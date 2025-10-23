@@ -1,0 +1,21 @@
+{
+  "timestamp": "20250528_174900",
+  "topic": "Cuộc khủng hoảng Bitcoin 2022",
+  "user_milestones": [
+    "Sụp đổ của Terra Luna",
+    "Phá sản FTX",
+    "Khủng hoảng thanh khoản crypto",
+    "Phản ứng của thị trường tài chính"
+  ],
+  "result": "Dưới đây là timeline chi tiết về \"Cuộc khủng hoảng Bitcoin 2022\" dựa trên các bài viết tìm được:\n\n### 1. **Ngày 9/5/2022: Bitcoin lao dốc thê thảm**\n- **Sự kiện**: Bitcoin giảm mạnh khoảng 10% sau đợt bán tháo cổ phiếu ở Mỹ.\n- **Nguyên nhân**: Tâm lý lo ngại của nhà đầu tư trước tình hình kinh tế toàn cầu và các chính sách tiền tệ thắt chặt.\n- **Diễn biến**: Giá Bitcoin giảm xuống mức 34.083 USD, mức thấp nhất kể từ đầu năm 2022.\n- **Tác động**: Gây ra làn sóng bán tháo trên thị trường tiền điện tử.\n- **Nguồn**: [CafeF](https://cafef.vn/bitcoin-lao-doc-the-tham-cham-day-moi-trong-nam-2022-20220509092821485.chn)\n\n### 2. **Tháng 7/2022: Khủng hoảng tiền số**\n- **Sự kiện**: Giá Bitcoin giảm từ khoảng 60.000 USD xuống còn 19.000 USD trong vòng 6 tháng.\n- **Nguyên nhân**: Sự sụp đổ của các dự án tiền điện tử lớn và sự mất niềm tin của nhà đầu tư.\n- **Diễn biến**: Thị trường tiền điện tử trải qua giai đoạn biến động mạnh.\n- **Tác động**: Nhiều nhà đầu tư nhỏ lẻ chịu thiệt hại nặng nề.\n- **Nguồn**: [CafeF](https://cafef.vn/khung-hoang-tien-so-tai-ong-that-ma-20220716072029718.chn)\n\n### 3. **Quý 2/2022: Quý sụt giảm sâu nhất trong 9 năm**\n- **Sự kiện**: Bitcoin mất 58% giá trị trong quý 2/2022.\n- **Nguyên nhân**: Áp lực từ các yếu tố kinh tế vĩ mô và sự sụp đổ của các dự án tiền điện tử.\n- **Diễn biến**: Giá trị thị trường tiền điện tử giảm mạnh, ước tính mất khoảng 1,2 nghìn tỷ USD.\n- **Tác động**: Gây ra sự hoảng loạn và bán tháo trên diện rộng.\n- **Nguồn**: [Soha](http://soha.vn/nhin-lai-nhung-yeu-to-khien-bitcoin-co-quy-sut-giam-sau-nhat-trong-9-nam-20220703161727722.htm)\n\n### 4. **Ngày 22/11/2022: Giá Bitcoin chạm mức thấp nhất trong 2 năm**\n- **Sự kiện**: Giá Bitcoin rơi xuống 15.480 USD.\n- **Nguyên nhân**: Áp lực từ các tin tức xấu liên quan đến thị trường tiền điện tử.\n- **Diễn biến**: Giá Bitcoin có sự phục hồi nhẹ nhưng vẫn ở mức thấp.\n- **Tác động**: Tâm lý nhà đầu tư tiếp tục bị ảnh hưởng tiêu cực.\n- **Nguồn**: [Soha](http://soha.vn/gia-bitcoin-cham-muc-thap-nhat-trong-2-nam-20221123140916597.htm)\n\n### 5. **Tháng 11/2022: Bitcoin lập đáy mới sau hàng loạt tin xấu**\n- **Sự kiện**: Bitcoin giảm xuống mức thấp nhất sau 2 năm.\n- **Nguyên nhân**: Sự phá sản của sàn giao dịch FTX và các tin tức tiêu cực khác.\n- **Diễn biến**: Thị trường tiền điện tử tiếp tục đối mặt với khó khăn.\n- **Tác động**: Gây ra sự mất niềm tin lớn trong cộng đồng đầu tư.\n- **Nguồn**: [CafeF](https://cafef.vn/bitcoin-lap-day-moi-sau-hang-loat-tin-xau-cua-thi-truong-tien-dien-tu-20221125152548297.chn)\n\n### 6. **Phản ứng của thị trường tài chính**\n- **Sự kiện**: Thị trường tài chính toàn cầu phản ứng trước sự biến động của Bitcoin.\n- **Nguyên nhân**: Sự liên kết ngày càng chặt chẽ giữa thị trường tiền điện tử và tài chính truyền thống.\n- **Diễn biến**: Các nhà đầu tư truyền thống cũng bị ảnh hưởng bởi sự biến động của Bitcoin.\n- **Tác động**: Gây ra sự thận trọng trong các quyết định đầu tư.\n- **Nguồn**: Tổng hợp từ các bài viết trên.\n\n### Nguồn tham khảo:\n- [CafeF](https://cafef.vn/bitcoin-lao-doc-the-tham-cham-day-moi-trong-nam-2022-20220509092821485.chn)\n- [CafeF](https://cafef.vn/khung-hoang-tien-so-tai-ong-that-ma-20220716072029718.chn)\n- [Soha](http://soha.vn/nhin-lai-nhung-yeu-to-khien-bitcoin-co-quy-sut-giam-sau-nhat-trong-9-nam-20220703161727722.htm)\n- [Soha](http://soha.vn/gia-bitcoin-cham-muc-thap-nhat-trong-2-nam-20221123140916597.htm)\n- [CafeF](https://cafef.vn/bitcoin-lap-day-moi-sau-hang-loat-tin-xau-cua-thi-truong-tien-dien-tu-20221125152548297.chn)",
+  "model": "gpt-4o",
+  "tools_available": [
+    "rewrite_query",
+    "search_articles",
+    "summarize_articles",
+    "choose_relevant_posts",
+    "get_celebrity_profile",
+    "get_big_story"
+  ],
+  "agent_type": "OpenAI Functions Agent"
+}

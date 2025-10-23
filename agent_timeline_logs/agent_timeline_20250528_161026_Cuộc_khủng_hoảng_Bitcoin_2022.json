@@ -1,0 +1,21 @@
+{
+  "timestamp": "20250528_161026",
+  "topic": "Cuộc khủng hoảng Bitcoin 2022",
+  "user_milestones": [
+    "Sụp đổ của Terra Luna",
+    "Phá sản FTX",
+    "Khủng hoảng thanh khoản crypto",
+    "Phản ứng của thị trường tài chính"
+  ],
+  "result": "Dựa trên các bài viết đã tìm thấy, tôi sẽ tạo một timeline chi tiết về \"Cuộc khủng hoảng Bitcoin 2022\" với các mốc thời gian quan trọng như sau:\n\n### Timeline: Cuộc khủng hoảng Bitcoin 2022\n\n1. **Tháng 1/2022: Khởi đầu khó khăn**\n   - **Sự kiện**: Bitcoin bắt đầu năm 2022 với sự sụt giảm mạnh, mất khoảng 14% giá trị chỉ trong tháng đầu tiên.\n   - **Nguyên nhân**: Sự gián đoạn dịch vụ Internet tại Kazakhstan, một trong những trung tâm khai thác Bitcoin lớn, cùng với lo ngại về lạm phát và chính sách tiền tệ thắt chặt của Cục Dự trữ Liên bang Mỹ (Fed).\n   - **Tác động**: Giá Bitcoin giảm xuống dưới 40.000 USD, tạo ra tâm lý lo ngại về một \"mùa đông tiền điện tử\".\n\n2. **Tháng 5/2022: Sụp đổ của Terra Luna**\n   - **Sự kiện**: TerraUSD, một stablecoin, mất giá trị neo với USD, kéo theo sự sụp đổ của đồng Luna.\n   - **Nguyên nhân**: Cơ chế duy trì giá trị của TerraUSD thất bại, dẫn đến sự mất niềm tin và bán tháo.\n   - **Tác động**: Thị trường tiền điện tử mất khoảng 42 tỷ USD, gây ra hiệu ứng domino cho các công ty liên quan.\n\n3. **Tháng 6/2022: Khủng hoảng thanh khoản**\n   - **Sự kiện**: Công ty cho vay tiền điện tử Celsius đóng băng tài sản của khách hàng và tuyên bố phá sản.\n   - **Nguyên nhân**: Khủng hoảng thanh khoản do sự sụp đổ của Terra Luna và áp lực từ thị trường.\n   - **Tác động**: Giá Bitcoin giảm mạnh, xuống dưới 20.000 USD lần đầu tiên kể từ năm 2020.\n\n4. **Tháng 11/2022: Phá sản FTX**\n   - **Sự kiện**: Sàn giao dịch FTX tuyên bố phá sản sau khi không thể đáp ứng yêu cầu rút tiền của khách hàng.\n   - **Nguyên nhân**: Quản lý tài chính yếu kém và sự sụp đổ niềm tin từ nhà đầu tư.\n   - **Tác động**: Bitcoin mất thêm 25% giá trị trong vòng chưa đầy 4 ngày, thị trường tiền điện tử tiếp tục lao dốc.\n\n5. **Tháng 12/2022: Phản ứng của thị trường tài chính**\n   - **Sự kiện**: Bitcoin kết thúc năm 2022 với mức giảm 64% giá trị so với đầu năm.\n   - **Nguyên nhân**: Lãi suất tăng, nhu cầu đối với tài sản rủi ro giảm, và sự sụp đổ của các công ty lớn trong ngành.\n   - **Tác động**: Niềm tin vào tiền điện tử bị lung lay, nhiều nhà đầu tư rút lui khỏi thị trường.\n\n6. **Tháng 1/2023: Hậu quả và triển vọng**\n   - **Sự kiện**: Thị trường tiền điện tử bắt đầu phục hồi nhẹ nhưng vẫn đối mặt với nhiều thách thức.\n   - **Nguyên nhân**: Các biện pháp quản lý chặt chẽ hơn và sự thận trọng từ nhà đầu tư.\n   - **Tác động**: Triển vọng cho năm 2023 vẫn u ám, với nhiều dự báo tiêu cực về giá Bitcoin.\n\n### Nguồn tham khảo:\n- [Soha](http://soha.vn/bitcoin-lao-doc-the-tham-cham-day-moi-trong-nam-2022-20220509164204808.htm)\n- [CafeBiz](https://cafebiz.vn/bitcoin-chia-tay-nam-2022-bang-noi-buon-sau-sac-trien-vong-nam-2023-u-am-176221230100836754.chn)\n- [Kenh14](https://kenh14.vn/bitcoin-gap-han-trong-nam-2022-chuyen-gia-du-doan-gia-co-the-roi-ve-duoi-muc-20000-usd-btc-20220111133951273.chn)\n- [CafeF](https://cafef.vn/2022-mua-dong-tien-so-lanh-leo-bac-nhat-lich-su-gia-bitcoin-roi-60-hang-chuc-cong-ty-pha-san-chi-trong-vai-thang-20230101141534465.chn)\n\nHy vọng timeline này cung cấp cái nhìn tổng quan và chi tiết về cuộc khủng hoảng Bitcoin trong năm 2022.",
+  "model": "gpt-4o",
+  "tools_available": [
+    "rewrite_query",
+    "search_articles",
+    "summarize_articles",
+    "choose_relevant_posts",
+    "get_celebrity_profile",
+    "get_big_story"
+  ],
+  "agent_type": "OpenAI Functions Agent"
+}

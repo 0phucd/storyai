@@ -1,0 +1,21 @@
+{
+  "timestamp": "20250528_171440",
+  "topic": "Cuộc khủng hoảng Bitcoin 2022",
+  "user_milestones": [
+    "Sụp đổ của Terra Luna",
+    "Phá sản FTX",
+    "Khủng hoảng thanh khoản crypto",
+    "Phản ứng của thị trường tài chính"
+  ],
+  "result": "Dưới đây là timeline chi tiết về \"Cuộc khủng hoảng Bitcoin 2022\" dựa trên các sự kiện lớn được ghi nhận:\n\n1. **Ngày 9/5/2022: Bitcoin chạm đáy mới**\n   - **Sự kiện:** Bitcoin giảm mạnh khoảng 10%, giao dịch ở mức 34.083 USD, mức thấp nhất kể từ tháng 7/2021.\n   - **Nguyên nhân:** Đợt bán tháo cổ phiếu ở Mỹ và việc Cục Dự trữ Liên bang Mỹ (Fed) nâng lãi suất lên nửa điểm phần trăm để đối phó với lạm phát.\n   - **Tác động:** Vốn hóa thị trường tiền điện tử toàn cầu giảm xuống mức 645 tỷ USD.\n\n2. **Ngày 20/6/2022: Bitcoin rớt xuống dưới 20.000 USD**\n   - **Sự kiện:** Giá Bitcoin giảm xuống mức 17.601,58 USD, giảm 74% từ mức đỉnh vào tháng 11/2021.\n   - **Nguyên nhân:** Lo ngại về việc Fed sẽ tiếp tục nâng lãi suất để kiềm chế lạm phát.\n   - **Tác động:** Nhiều doanh nghiệp kinh doanh Bitcoin lớn thông báo sa thải nhân viên, thị trường tiền mã hóa chịu áp lực lớn.\n\n3. **Ngày 14/7/2022: Celsius nộp đơn xin phá sản**\n   - **Sự kiện:** Celsius, công ty cho vay tiền số lớn nhất thế giới, nộp đơn xin phá sản.\n   - **Nguyên nhân:** Khủng hoảng thanh khoản và áp lực từ thị trường tiền số.\n   - **Tác động:** Tạo ra cú sốc lớn trong ngành công nghệ, nhiều công ty công nghệ phải sa thải nhân sự.\n\n4. **Ngày 26/8/2022: Bitcoin thủng mốc 20.000 USD**\n   - **Sự kiện:** Bitcoin giao dịch ở mức 19.661,7 USD, giảm gần 8% trong một tuần.\n   - **Nguyên nhân:** Chủ tịch Fed Jerome Powell tuyên bố thắt chặt chính sách để đối phó với lạm phát.\n   - **Tác động:** Tâm lý e ngại rủi ro đẩy giá Bitcoin xuống dưới ngưỡng quan trọng, ảnh hưởng đến thị trường tiền mã hóa.\n\n5. **Ngày 11/11/2022: FTX tuyên bố phá sản**\n   - **Sự kiện:** FTX, sàn giao dịch tiền số lớn thứ hai thế giới, tuyên bố phá sản với khoản nợ 3,1 tỷ USD.\n   - **Nguyên nhân:** Khủng hoảng thanh khoản và quản lý tài chính yếu kém.\n   - **Tác động:** Khoảng 1 triệu khách hàng và nhà đầu tư chịu thiệt hại, gây ra làn sóng lo ngại trong ngành.\n\n6. **Ngày 22/11/2022: Genesis Trading đối mặt nguy cơ phá sản**\n   - **Sự kiện:** Genesis Trading thông báo ngừng hỗ trợ rút tiền và cung cấp các khoản vay mới.\n   - **Nguyên nhân:** Liên đới từ sự sụp đổ của FTX và các cú sập khác trong thị trường tiền mã hóa.\n   - **Tác động:** Gây ra cú sốc lớn với các nhà đầu tư, thị trường tiền điện tử tiếp tục chịu áp lực.\n\n**Nguồn tham khảo:**\n- [Soha](http://soha.vn/bitcoin-lao-doc-the-tham-cham-day-moi-trong-nam-2022-20220509164204808.htm)\n- [CafeF](https://cafef.vn/bitcoin-thung-moc-20000-usd-20220829145313343.chn)\n- [CafeF](https://cafef.vn/bitcoin-lap-day-moi-sau-hang-loat-tin-xau-cua-thi-truong-tien-dien-tu-20221125152548297.chn)\n- [CafeF](https://cafef.vn/tuong-lai-bitcoin-ra-sao-sau-khi-rot-xuong-duoi-20000usd-2022062009240585.chn)\n- [CafeF](https://cafef.vn/khung-hoang-tien-so-tai-ong-that-ma-20220716072029718.chn)",
+  "model": "gpt-4o",
+  "tools_available": [
+    "rewrite_query",
+    "search_articles",
+    "summarize_articles",
+    "choose_relevant_posts",
+    "get_celebrity_profile",
+    "get_big_story"
+  ],
+  "agent_type": "OpenAI Functions Agent"
+}

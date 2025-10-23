@@ -1,0 +1,21 @@
+{
+  "timestamp": "20250528_174524",
+  "topic": "Cuộc khủng hoảng Bitcoin 2022",
+  "user_milestones": [
+    "Sụp đổ của Terra Luna",
+    "Phá sản FTX",
+    "Khủng hoảng thanh khoản crypto",
+    "Phản ứng của thị trường tài chính"
+  ],
+  "result": "Dưới đây là timeline chi tiết về \"Cuộc khủng hoảng Bitcoin 2022\" với 6 mốc thời gian quan trọng:\n\n1. **Tháng 5/2022: Bitcoin chạm đáy mới**\n   - **Ngày 9/5/2022**: Bitcoin giảm mạnh xuống mức 34.083 USD, mức thấp nhất kể từ tháng 7/2021. Nguyên nhân chính là do đợt bán tháo cổ phiếu ở Mỹ và việc Cục Dự trữ Liên bang Mỹ (Fed) nâng lãi suất để đối phó với lạm phát. Điều này đã kéo vốn hóa thị trường tiền điện tử toàn cầu xuống mức 645 tỷ USD.\n   - **Nguồn**: [Soha](http://soha.vn/bitcoin-lao-doc-the-tham-cham-day-moi-trong-nam-2022-20220509164204808.htm)\n\n2. **Tháng 5/2022: Sự sụp đổ của Terra Luna**\n   - **Tháng 5/2022**: Đồng TerraUSD và token Luna sụp đổ, gây sốc cho toàn ngành tiền mã hóa. TerraUSD mất chế độ neo tỷ giá với USD, dẫn đến sự sụp đổ của hệ thống quản lý bằng thuật toán.\n   - **Nguồn**: [Soha](http://soha.vn/nhin-lai-nhung-yeu-to-khien-bitcoin-co-quy-sut-giam-sau-nhat-trong-9-nam-20220703161727722.htm)\n\n3. **Tháng 6/2022: Khủng hoảng thanh khoản và phá sản Celsius**\n   - **Tháng 6/2022**: Sàn cho vay tiền mã hóa Celsius ngừng giao dịch rút tiền, viện dẫn điều kiện thị trường khó khăn. Celsius sau đó nộp đơn xin phá sản vào ngày 14/7/2022.\n   - **Nguồn**: [CafeF](https://cafef.vn/khung-hoang-tien-so-tai-ong-that-ma-20220716072029718.chn)\n\n4. **Tháng 6/2022: Bitcoin rớt xuống dưới 20.000 USD**\n   - **Tháng 6/2022**: Giá Bitcoin rơi xuống dưới 20.000 USD, gây lo ngại cho nhà đầu tư. Nguyên nhân chính là do lo ngại về lạm phát và các biện pháp của Fed.\n   - **Nguồn**: [CafeF](https://cafef.vn/tuong-lai-bitcoin-ra-sao-sau-khi-rot-xuong-duoi-20000usd-2022062009240585.chn)\n\n5. **Tháng 7/2022: Phá sản Three Arrows Capital**\n   - **Tháng 7/2022**: Quỹ đầu cơ Three Arrows Capital, một trong những quỹ lớn nhất trong ngành tiền mã hóa, lâm vào khó khăn và vỡ nợ với khoản vay trị giá hơn 660 triệu USD.\n   - **Nguồn**: [Soha](http://soha.vn/nhin-lai-nhung-yeu-to-khien-bitcoin-co-quy-sut-giam-sau-nhat-trong-9-nam-20220703161727722.htm)\n\n6. **Tháng 7/2022: Phản ứng của thị trường tài chính**\n   - **Tháng 7/2022**: Cuộc khủng hoảng tiền số đã tạo ra một cú domino tới khắp các lĩnh vực công nghệ, dẫn đến việc sa thải nhân sự và cắt giảm chi phí tại nhiều công ty công nghệ.\n   - **Nguồn**: [CafeF](https://cafef.vn/khung-hoang-tien-so-tai-ong-that-ma-20220716072029718.chn)\n\nCác mốc thời gian trên đã được sắp xếp theo thứ tự thời gian và bao gồm các nguồn tham khảo để đảm bảo tính chính xác và đầy đủ của thông tin.",
+  "model": "gpt-4o",
+  "tools_available": [
+    "rewrite_query",
+    "search_articles",
+    "summarize_articles",
+    "choose_relevant_posts",
+    "get_celebrity_profile",
+    "get_big_story"
+  ],
+  "agent_type": "OpenAI Functions Agent"
+}

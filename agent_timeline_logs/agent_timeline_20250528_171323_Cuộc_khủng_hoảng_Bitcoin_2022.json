@@ -1,0 +1,21 @@
+{
+  "timestamp": "20250528_171323",
+  "topic": "Cuộc khủng hoảng Bitcoin 2022",
+  "user_milestones": [
+    "Sụp đổ của Terra Luna",
+    "Phá sản FTX",
+    "Khủng hoảng thanh khoản crypto",
+    "Phản ứng của thị trường tài chính"
+  ],
+  "result": "Tôi đã tìm thấy một số bài viết liên quan đến \"Cuộc khủng hoảng Bitcoin 2022\". Dưới đây là một số thông tin quan trọng từ các bài viết này:\n\n1. **Sụp đổ của Terra Luna (Tháng 5/2022):**\n   - TerraUSD, một stablecoin, mất giá so với đồng USD, gây ra sự sụp đổ của cả TerraUSD và Luna. Điều này dẫn đến khoản lỗ 20,5 tỷ USD cho các nhà đầu tư chỉ trong một tuần. Sự kiện này được coi là một trong những sự kiện lớn nhất trong thị trường tiền điện tử năm 2022.\n\n2. **Phá sản FTX (Tháng 11/2022):**\n   - Sàn giao dịch FTX tuyên bố phá sản với khoản nợ 3,1 tỷ USD. Sự sụp đổ của FTX đã gây ra một cú sốc lớn cho thị trường tiền điện tử, ảnh hưởng đến hàng triệu khách hàng và nhà đầu tư.\n\n3. **Khủng hoảng thanh khoản crypto:**\n   - Nhiều công ty tiền điện tử lớn như Celsius và Three Arrows Capital đã phá sản do không thể thanh toán nợ. Điều này dẫn đến sự mất niềm tin của nhà đầu tư vào thị trường tiền điện tử.\n\n4. **Phản ứng của thị trường tài chính:**\n   - Giá Bitcoin giảm mạnh, mất hơn 60% giá trị trong năm 2022. Các nhà đầu tư lo ngại về việc tăng lãi suất của Cục Dự trữ Liên bang Mỹ (Fed) và sự không chắc chắn trong thị trường tiền điện tử.\n\n5. **Sự kiện khác:**\n   - Nhiều công ty tiền điện tử đã phải đối mặt với các vấn đề pháp lý và tài chính, dẫn đến sự giám sát chặt chẽ hơn từ các cơ quan quản lý.\n\n6. **Tác động dài hạn:**\n   - Cuộc khủng hoảng đã làm nổi bật những điểm yếu trong cấu trúc của ngành tiền điện tử, đồng thời thúc đẩy các cuộc thảo luận về quy định và giám sát chặt chẽ hơn.\n\nCác nguồn tham khảo bao gồm các bài viết từ Soha, Cafebiz, Kenh14, Afamily, và Genk. Những bài viết này cung cấp cái nhìn sâu sắc về các sự kiện và tác động của cuộc khủng hoảng Bitcoin năm 2022.",
+  "model": "gpt-4o",
+  "tools_available": [
+    "rewrite_query",
+    "search_articles",
+    "summarize_articles",
+    "choose_relevant_posts",
+    "get_celebrity_profile",
+    "get_big_story"
+  ],
+  "agent_type": "OpenAI Functions Agent"
+}

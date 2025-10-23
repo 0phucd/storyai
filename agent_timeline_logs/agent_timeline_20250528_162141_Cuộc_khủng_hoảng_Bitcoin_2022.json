@@ -1,0 +1,21 @@
+{
+  "timestamp": "20250528_162141",
+  "topic": "Cuộc khủng hoảng Bitcoin 2022",
+  "user_milestones": [
+    "Sụp đổ của Terra Luna",
+    "Phá sản FTX",
+    "Khủng hoảng thanh khoản crypto",
+    "Phản ứng của thị trường tài chính"
+  ],
+  "result": "Dựa trên các bài viết đã tìm thấy, tôi sẽ tạo một timeline chi tiết về \"Cuộc khủng hoảng Bitcoin 2022\" với các mốc thời gian quan trọng như sau:\n\n### Timeline: Cuộc khủng hoảng Bitcoin 2022\n\n1. **Tháng 5/2022 - Sụp đổ của Terra Luna**\n   - **Ngày cụ thể:** Không rõ ngày cụ thể\n   - **Sự kiện:** TerraUSD, một stablecoin, mất giá so với đồng USD, kéo theo sự sụp đổ của Luna.\n   - **Nguyên nhân:** Cơ chế duy trì giá trị của TerraUSD thất bại, dẫn đến việc cả hai đồng tiền này mất giá trị.\n   - **Tác động:** Mất khoảng 42 tỷ USD của nhà đầu tư toàn cầu, gây ra hiệu ứng domino trong thị trường tiền điện tử.\n\n2. **Tháng 6/2022 - Khủng hoảng thanh khoản crypto**\n   - **Ngày cụ thể:** Không rõ ngày cụ thể\n   - **Sự kiện:** Celsius Network đóng băng tài sản của khách hàng và tuyên bố phá sản.\n   - **Nguyên nhân:** Điều kiện thị trường khắc nghiệt và quản lý tài sản kém.\n   - **Tác động:** Gây ra sự hoảng loạn và bán tháo trên thị trường tiền điện tử.\n\n3. **Tháng 6/2022 - Phá sản của Three Arrows Capital**\n   - **Ngày cụ thể:** Không rõ ngày cụ thể\n   - **Sự kiện:** Quỹ đầu cơ tiền điện tử Three Arrows Capital tuyên bố phá sản.\n   - **Nguyên nhân:** Không thể thanh toán các khoản nợ lớn do đầu tư thất bại.\n   - **Tác động:** Gây ra sự mất niềm tin và bán tháo trên thị trường.\n\n4. **Tháng 11/2022 - Phá sản FTX**\n   - **Ngày cụ thể:** Không rõ ngày cụ thể\n   - **Sự kiện:** Sàn giao dịch FTX tuyên bố phá sản.\n   - **Nguyên nhân:** Khủng hoảng thanh khoản và quản lý tài chính kém.\n   - **Tác động:** Gây ra sự sụp đổ lớn trong thị trường tiền điện tử, Bitcoin giảm mạnh.\n\n5. **Tháng 12/2022 - Phản ứng của thị trường tài chính**\n   - **Ngày cụ thể:** Không rõ ngày cụ thể\n   - **Sự kiện:** Bitcoin kết thúc năm 2022 với mức giảm 64% giá trị.\n   - **Nguyên nhân:** Lãi suất tăng, nhu cầu tài sản rủi ro giảm, và sự sụp đổ của các công ty lớn.\n   - **Tác động:** Mất niềm tin từ các nhà đầu tư, dòng vốn rút khỏi thị trường tiền điện tử.\n\n6. **Tháng 12/2022 - Tổng kết năm 2022**\n   - **Ngày cụ thể:** Không rõ ngày cụ thể\n   - **Sự kiện:** Tổng giá trị thị trường tiền điện tử giảm mạnh, nhiều công ty phá sản.\n   - **Nguyên nhân:** Sự sụp đổ của các công ty lớn và điều kiện kinh tế toàn cầu bất lợi.\n   - **Tác động:** Thị trường tiền điện tử trải qua một trong những năm tồi tệ nhất lịch sử.\n\n### Nguồn tham khảo:\n- [Soha](http://soha.vn)\n- [Cafebiz](https://cafebiz.vn)\n- [Kenh14](https://kenh14.vn)\n- [Cafef](https://cafef.vn)\n- [Afamily](https://afamily.vn)\n\nNếu bạn cần thêm thông tin chi tiết hoặc có câu hỏi khác, hãy cho tôi biết!",
+  "model": "gpt-4o",
+  "tools_available": [
+    "rewrite_query",
+    "search_articles",
+    "summarize_articles",
+    "choose_relevant_posts",
+    "get_celebrity_profile",
+    "get_big_story"
+  ],
+  "agent_type": "OpenAI Functions Agent"
+}

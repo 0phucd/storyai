@@ -1,0 +1,21 @@
+{
+  "timestamp": "20250528_165745",
+  "topic": "Cuộc khủng hoảng Bitcoin 2022",
+  "user_milestones": [
+    "Sụp đổ của Terra Luna",
+    "Phá sản FTX",
+    "Khủng hoảng thanh khoản crypto",
+    "Phản ứng của thị trường tài chính"
+  ],
+  "result": "Tôi đã tìm thấy một số bài viết liên quan đến \"Cuộc khủng hoảng Bitcoin 2022\". Dưới đây là một số thông tin quan trọng từ các bài viết này:\n\n1. **Sụp đổ của Terra Luna (Tháng 5/2022)**:\n   - TerraUSD, một stablecoin, đã mất giá so với đồng USD, gây ra sự sụp đổ của cả hệ sinh thái Terra. Điều này dẫn đến sự mất mát lớn cho các nhà đầu tư và gây ra hiệu ứng domino trong thị trường tiền điện tử.\n\n2. **Phá sản FTX (Tháng 11/2022)**:\n   - Sàn giao dịch FTX tuyên bố phá sản với khoản nợ lớn, gây ra một cú sốc lớn cho thị trường tiền điện tử. Sự sụp đổ này ảnh hưởng đến nhiều nhà đầu tư và các công ty liên quan.\n\n3. **Khủng hoảng thanh khoản crypto**:\n   - Nhiều công ty tiền điện tử lớn như Celsius và Three Arrows Capital đã phá sản do không thể duy trì thanh khoản, dẫn đến sự mất mát lớn cho thị trường.\n\n4. **Phản ứng của thị trường tài chính**:\n   - Thị trường tài chính toàn cầu đã phản ứng tiêu cực trước các sự kiện này, với giá Bitcoin và các đồng tiền điện tử khác giảm mạnh. Lãi suất tăng và các chính sách thắt chặt tiền tệ cũng góp phần vào sự suy giảm này.\n\n5. **Tác động dài hạn**:\n   - Cuộc khủng hoảng đã làm giảm niềm tin của nhà đầu tư vào tiền điện tử, dẫn đến sự sụt giảm mạnh về giá trị và vốn hóa thị trường.\n\n6. **Phản ứng của các tổ chức và chính phủ**:\n   - Nhiều chính phủ và tổ chức tài chính đã bắt đầu xem xét lại các quy định và chính sách liên quan đến tiền điện tử để bảo vệ nhà đầu tư và ổn định thị trường.\n\nTôi sẽ tiếp tục tìm kiếm thêm thông tin chi tiết và các nguồn tham khảo để hoàn thiện timeline này.",
+  "model": "gpt-4o",
+  "tools_available": [
+    "rewrite_query",
+    "search_articles",
+    "summarize_articles",
+    "choose_relevant_posts",
+    "get_celebrity_profile",
+    "get_big_story"
+  ],
+  "agent_type": "OpenAI Functions Agent"
+}

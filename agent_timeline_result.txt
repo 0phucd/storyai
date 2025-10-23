@@ -1,0 +1,50 @@
+Dưới đây là timeline chi tiết về "Cuộc khủng hoảng Bitcoin 2022" với 6 mốc thời gian quan trọng:
+
+1. **Tháng 5/2022 - Sụp đổ của Terra Luna**
+   - **Ngày tháng cụ thể**: Tháng 5/2022
+   - **Mô tả sự kiện**: TerraUSD, một stablecoin, và đồng tiền chị em Luna đã giảm mạnh giá trị, gây thiệt hại khoảng 42 tỷ USD cho các nhà đầu tư toàn cầu.
+   - **Nguyên nhân**: Sự mất niềm tin của nhà đầu tư vào khả năng duy trì giá trị ổn định của TerraUSD.
+   - **Diễn biến**: Giá trị của TerraUSD và Luna giảm mạnh, gây ra làn sóng bán tháo trên thị trường tiền điện tử.
+   - **Tác động**: Gây ra hiệu ứng domino, ảnh hưởng đến nhiều công ty và dự án tiền điện tử khác.
+
+2. **Tháng 6/2022 - Khủng hoảng thanh khoản crypto**
+   - **Ngày tháng cụ thể**: Tháng 6/2022
+   - **Mô tả sự kiện**: Công ty cho vay tiền điện tử Celsius đóng băng tài sản của khách hàng và tuyên bố phá sản với khoản lỗ 1,2 tỷ USD. Quỹ phòng hộ Three Arrows Capital cũng phá sản.
+   - **Nguyên nhân**: Áp lực thanh khoản và sự sụp đổ của Terra Luna.
+   - **Diễn biến**: Các công ty không thể đáp ứng yêu cầu rút tiền của khách hàng, dẫn đến phá sản.
+   - **Tác động**: Gây ra sự hoảng loạn và bán tháo trên thị trường tiền điện tử.
+
+3. **Tháng 6/2022 - Bitcoin rớt giá dưới 20.000 USD**
+   - **Ngày tháng cụ thể**: Tháng 6/2022
+   - **Mô tả sự kiện**: Giá Bitcoin giảm xuống dưới 20.000 USD, mức thấp nhất kể từ năm 2017.
+   - **Nguyên nhân**: Tâm lý bi quan trên thị trường và áp lực từ việc tăng lãi suất của Fed.
+   - **Diễn biến**: Nhà đầu tư bán tháo Bitcoin và các tài sản rủi ro khác.
+   - **Tác động**: Mất niềm tin vào thị trường tiền điện tử, nhiều nhà đầu tư chịu thiệt hại lớn.
+
+4. **Tháng 11/2022 - Phá sản FTX**
+   - **Ngày tháng cụ thể**: Tháng 11/2022
+   - **Mô tả sự kiện**: Sàn giao dịch FTX phá sản sau khi Binance tuyên bố bán các token FTT.
+   - **Nguyên nhân**: Khủng hoảng thanh khoản và quản lý tài chính yếu kém của FTX.
+   - **Diễn biến**: FTX nộp đơn xin phá sản, gây ra sự hoảng loạn trên thị trường.
+   - **Tác động**: Gây ra hiệu ứng lan tỏa, ảnh hưởng đến nhiều công ty và nhà đầu tư trong ngành.
+
+5. **Tháng 11/2022 - Bitcoin chạm mức thấp nhất trong 2 năm**
+   - **Ngày tháng cụ thể**: 22/11/2022
+   - **Mô tả sự kiện**: Giá Bitcoin giảm xuống 15.480 USD, mức thấp nhất kể từ tháng 11/2020.
+   - **Nguyên nhân**: Sự sụp đổ của FTX và lo ngại về hiệu ứng lan tỏa.
+   - **Diễn biến**: Giá Bitcoin và các đồng tiền điện tử khác tiếp tục giảm mạnh.
+   - **Tác động**: Thị trường tiền điện tử mất hơn 1.400 tỷ USD giá trị trong năm 2022.
+
+6. **Tháng 12/2022 - Kết thúc năm 2022 với triển vọng u ám**
+   - **Ngày tháng cụ thể**: Cuối năm 2022
+   - **Mô tả sự kiện**: Bitcoin mất 64% giá trị trong năm 2022, với giá trị vốn hóa giảm 1,4 nghìn tỷ USD.
+   - **Nguyên nhân**: Lãi suất tăng trên toàn cầu và nhu cầu đối với các tài sản rủi ro giảm sút.
+   - **Diễn biến**: Các quỹ tiền điện tử nhận được dòng vốn ròng chảy vào thấp hơn nhiều so với năm trước.
+   - **Tác động**: Thị trường tiền điện tử đối mặt với một năm đầy thách thức và triển vọng u ám cho năm 2023.
+
+**Nguồn tham khảo**:
+- [Soha.vn](http://soha.vn/bitcoin-lao-doc-the-tham-cham-day-moi-trong-nam-2022-20220509164204808.htm)
+- [CafeBiz.vn](https://cafebiz.vn/bitcoin-chia-tay-nam-2022-bang-noi-buon-sau-sac-trien-vong-nam-2023-u-am-176221230100836754.chn)
+- [CafeF.vn](https://cafef.vn/tuong-lai-bitcoin-ra-sao-sau-khi-rot-xuong-duoi-20000usd-2022062009240585.chn)
+- [CafeF.vn](https://cafef.vn/khung-hoang-tien-so-tai-ong-that-ma-20220716072029718.chn)
+- [Soha.vn](http://soha.vn/gia-bitcoin-cham-muc-thap-nhat-trong-2-nam-20221123140916597.htm)
